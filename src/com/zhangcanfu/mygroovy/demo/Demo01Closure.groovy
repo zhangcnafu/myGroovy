@@ -4,7 +4,9 @@ package com.zhangcanfu.mygroovy.demo
 //1.2. 作为对象的闭包
 def listener = { e -> println "Clicked on $e.source" }
 assert listener instanceof Closure
+
 Closure callback = { println 'Done!' }
+
 Closure<Boolean> isTextFile = {
     File it -> it.name.endsWith('.txt')
 }
